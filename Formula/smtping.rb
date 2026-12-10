@@ -5,21 +5,21 @@
 class Smtping < Formula
   desc "Verify email addresses and lists from the terminal with SMTPing"
   homepage "https://smtping.com/cli"
-  version "1.3.0"
+  version "1.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/smtping/smtping-go/releases/download/v1.3.0/smtping_darwin_amd64.tar.gz"
-      sha256 "a640709007dbdcefaf9cf120f754ea0ee390f4d18186b1b9b2500a6b1e8578d5"
+      url "https://github.com/smtping/smtping-go/releases/download/v1.4.0/smtping_darwin_amd64.tar.gz"
+      sha256 "54e5189070f549b314c1c0b962738e332b8844dfb45629e6d8cdf832f9adc4c5"
 
       define_method(:install) do
         bin.install "smtping"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/smtping/smtping-go/releases/download/v1.3.0/smtping_darwin_arm64.tar.gz"
-      sha256 "c640b3e2a06e952ff92706c901262da2ba971c7295970526a1f9489d678bb2c1"
+      url "https://github.com/smtping/smtping-go/releases/download/v1.4.0/smtping_darwin_arm64.tar.gz"
+      sha256 "d75bc4056018bc3e80edd29e6a92e99c0fbdf4c515301477a9faf399bcaf18d9"
 
       define_method(:install) do
         bin.install "smtping"
@@ -29,15 +29,15 @@ class Smtping < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/smtping/smtping-go/releases/download/v1.3.0/smtping_linux_amd64.tar.gz"
-      sha256 "62a783433584986bcf32c599828a2ea7e460e6693d15d1db027dc04c3df46c9b"
+      url "https://github.com/smtping/smtping-go/releases/download/v1.4.0/smtping_linux_amd64.tar.gz"
+      sha256 "8084ebbfc9abc31246d8293e1a22d81326f52ce0d4ca0546f5877b3d2c582718"
       define_method(:install) do
         bin.install "smtping"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/smtping/smtping-go/releases/download/v1.3.0/smtping_linux_arm64.tar.gz"
-      sha256 "fef384de183b3a15795d4a268d7fd67a25d64e9b756733bbc9028d42fa879153"
+      url "https://github.com/smtping/smtping-go/releases/download/v1.4.0/smtping_linux_arm64.tar.gz"
+      sha256 "534c59c718c1e2b7b04f0ae4de5b9335e14ec3235267808bc0adacb5432055dc"
       define_method(:install) do
         bin.install "smtping"
       end
